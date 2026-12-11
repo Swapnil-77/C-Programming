@@ -20,7 +20,7 @@
 //     }
 // }
 
-//   printf("Enter a Num:");
+//   printf("Enter a Nums:");
 //     scanf("%d",&num);
 
 #include<stdio.h>
