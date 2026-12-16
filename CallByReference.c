@@ -76,7 +76,7 @@
 
 void updateSalary(int *Salary)
 {
-    *Salary = *Salary + 2;       //+2 rupaye Diwali Bonus
+    *Salary = *Salary + 3;       //+2 rupaye Diwali Bonus
 
     printf("Inside function: Salary = %d\n", *Salary);
 }
